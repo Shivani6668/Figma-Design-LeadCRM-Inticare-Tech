@@ -1,0 +1,106 @@
+.how-it-works {
+  text-align: center;
+  padding: 40px 10px;
+  background-color: #e9edf8;
+}
+
+
+.leadcrm-subtitle {
+text-align: start;
+    color: #11123f;
+  font-weight: 600;
+  font-size: 2rem;
+  
+}
+.how-it-works p.subtitle {
+text-align: start;
+  color: #475569;
+  font-size: 1rem;
+}
+
+.steps-row {
+  display: flex;
+  justify-content: center;
+  gap: 25px;
+  flex-wrap: nowrap; /* keep in single row */
+}
+
+.step-card {
+  background: #ffffff;
+  border-radius: 20px;
+  box-shadow: 0 5px 20px rgba(0,0,0,0.05);
+  padding: 30px 20px;
+  transition: all 0.3s ease;
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  
+  flex: 1;           /* take equal space */
+  min-width: 200px;  /* won't shrink below this */
+  max-width: 250px;  /* optional max width */
+}
+
+.step-card:hover {
+  transform: translateY(-5px);
+}
+
+.step-number {
+  font-size: 3rem;
+  font-weight: 700;
+  color: #0284c7;
+  margin-bottom: 10px;
+}
+
+.step-title {
+  font-weight: 700;
+  color: #0f172a;
+  font-size: 1.05rem;
+  margin-bottom: 10px;
+}
+
+.step-desc {
+  color: #475569;
+  font-size: 0.95rem;
+  margin-bottom: 20px;
+}
+
+.step-card img.step-img {
+  width: 100%;
+  border-radius: 10px;
+  object-fit: cover;
+}
+
+.cta-btn {
+  background: #a3e635;
+  border: none;
+  padding: 13px 28px;
+  border-radius: 10px;
+  color: #000;
+  font-weight: 600;
+  font-size: 1rem;
+  margin-top: 50px;
+  transition: all 0.3s ease;
+}
+
+.cta-btn:hover {
+  background: #84cc16;
+}
+
+/* Responsive adjustments */
+@media (max-width: 1200px) {
+  .step-card {
+    min-width: 180px;
+  }
+}
+
+@media (max-width: 768px) {
+  .steps-row {
+    gap: 15px;
+  }
+  
+  .step-card {
+    min-width: 150px;
+    padding: 20px 15px;
+  }
+}

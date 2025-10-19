@@ -1,0 +1,21 @@
+.features {
+  display: flex;
+  justify-content: center;
+  gap: 40px;
+  padding: 50px 0;
+  border-top: 1px solid #e8edff;
+  background: #fff;
+}
+
+.feature {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  color: #333;
+  font-size: 15px;
+}
+
+.feature span {
+  color: #007bff;
+  font-weight: 700;
+}

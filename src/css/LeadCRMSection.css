@@ -1,0 +1,64 @@
+.leadcrm-section {
+  background-color: #e9edf8;
+  text-align: center;
+  padding: 60px 20px;
+  font-family: "Poppins", sans-serif;
+}
+
+.leadcrm-container {
+  max-width: 1100px;
+  margin: 0 auto;
+}
+
+.leadcrm-subtitle {
+text-align: start;
+    color: #11123f;
+  font-weight: 600;
+  font-size: 2rem;
+  margin-bottom: 30px;
+}
+
+
+.leadcrm-logos img:hover {
+  transform: scale(1.05);
+}
+
+.leadcrm-image-container {
+  display: flex;
+  justify-content: center;
+  margin-bottom: 30px;
+}
+
+.leadcrm-image {
+  max-width: 100%;
+  border-radius: 12px;
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.15);
+}
+
+.leadcrm-btn {
+  background-color: #00c853;
+  color: #fff;
+  border: none;
+  padding: 14px 36px;
+  font-size: 1.1rem;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: background 0.3s;
+}
+
+.leadcrm-btn:hover {
+  background-color: #009e3e;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .leadcrm-title {
+    font-size: 1.6rem;
+  }
+  .leadcrm-subtitle {
+    font-size: 1.2rem;
+  }
+  .leadcrm-logos img {
+    height: 32px;
+  }
+}

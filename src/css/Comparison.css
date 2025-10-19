@@ -1,0 +1,28 @@
+/* Copy all your previous comparison-section CSS here */
+.comparison-section { padding: 70px 20px; text-align: center; }
+.comparison-section h2 { font-weight: 700; font-size: 1.9rem; margin-bottom: 50px; color: #111827; }
+
+.card-container { display: flex; justify-content: center; flex-wrap: wrap; gap: 30px; position: relative; }
+.comparison-card { background: #fff; border: 1px solid #e5e7eb; border-radius: 16px; box-shadow: 0 5px 20px rgba(0,0,0,0.05); width: 390px; text-align: left; padding: 25px 28px; transition: all 0.3s ease; }
+.comparison-card:hover { transform: translateY(-5px); }
+.comparison-card img.top-image { width: 100%; border-radius: 10px; margin-bottom: 20px; }
+.comparison-card h5 { font-weight: 700; font-size: 1.1rem; margin-bottom: 18px; display: flex; align-items: center; flex-wrap: wrap; gap: 8px; }
+.with h5 { color: #059669; }
+.without h5 { color: #e11d48; }
+.comparison-card ul { list-style: none; padding: 0; margin: 0; }
+.comparison-card ul li { display: flex; align-items: flex-start; margin-bottom: 16px; font-size: 0.95rem; line-height: 1.55; }
+.comparison-card ul li img.icon { width: 18px; height: 18px; margin-right: 10px; margin-top: 3px; }
+
+.badge-pill { display: inline-block; border-radius: 9999px; font-size: 0.7rem; font-weight: 600; line-height: 1; padding: 4px 8px; white-space: nowrap; vertical-align: middle; }
+.badge-red { background-color: #fee2e2; color: #b91c1c; }
+.badge-green { background-color: #dcfce7; color: #15803d; }
+
+.vs-text { position: absolute; top: 45%; left: 50%; transform: translate(-50%, -50%); background: #f8fafc; padding: 12px 22px; border-radius: 50%; font-weight: 700; color: #64748b; box-shadow: 0 3px 10px rgba(0,0,0,0.1); }
+
+.cta-btn { background: #a3e635; border: none; padding: 13px 28px; border-radius: 10px; color: #000; font-weight: 600; font-size: 1rem; margin-top: 50px; transition: all 0.3s ease; }
+.cta-btn:hover { background: #84cc16; }
+
+@media(max-width: 992px) {
+  .vs-text { display: none; }
+  .save-hours { position: static; margin-top: 30px; }
+}
